@@ -1,0 +1,17 @@
+{
+  "name": "臺北市 EMT Knowledge Trainer｜救護規範覆盤與訓練系統",
+  "short_name": "EMT Knowledge",
+  "description": "臺北市救護技術員到院前緊急救護作業程序手冊、單項技術規範與勤務執行程序覆盤學習工具",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

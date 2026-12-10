@@ -1,0 +1,26 @@
+name: 💡 功能建議 / 體驗回饋
+description: 提出新功能想法、介面改善建議或優先想擴充的救護章節
+title: "[建議] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 使用情境
+      description: 在什麼勤務覆盤或學習情境下，會需要這項功能或章節？
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建議功能或改善方向
+      description: 請描述您希望系統增加或調整的內容。
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 補充說明（選填）
+      description: 其他想法、參考介面或優先順序建議。

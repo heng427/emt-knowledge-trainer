@@ -1,0 +1,42 @@
+name: 📋 救護規範內容修正 / 條文勘誤
+description: 回報系統內的處置流程、紅旗警示、劑量、層級權限或題庫內容與現行規範不符之處
+title: "[規範勘誤] "
+labels: ["protocol-feedback"]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: 涉及章節或技術編號
+      description: 請填寫對應的流程或技術編號，例如：M1 OHCA、M7 胸痛、G4 XABCDE、單項技術 77、6-02 等。
+      placeholder: 例如：M7 疑似急性冠心症 / 單項技術 77
+    validations:
+      required: true
+
+  - type: dropdown
+    id: source_doc
+    attributes:
+      label: 依據文件
+      description: 請選擇您比對的規範來源。
+      options:
+        - 2024.3.15 臺北市政府緊急救護技術員到院前緊急救護作業程序手冊（第五版）
+        - 臺北市政府消防局緊急醫療救護單項技術操作規範（112.3.25 修訂版）
+        - 臺北市政府消防局緊急救護勤務執行程序彙編（1070116 版）
+        - 其他補充規定或最新公告
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_content
+    attributes:
+      label: 系統目前顯示內容
+      description: 請複製或簡述系統目前顯示的條文、警示或題目選項。
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggested_fix
+    attributes:
+      label: 建議修正內容與條文依據
+      description: 請說明應調整為何種寫法，並附上相關頁數、條文或操作細節以利核對。
+    validations:
+      required: true

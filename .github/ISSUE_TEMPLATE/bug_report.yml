@@ -1,0 +1,53 @@
+name: 🐛 Bug 回報
+description: 回報系統操作異常、畫面跑版、解析錯誤或功能無法正常運作的問題
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 問題描述
+      description: 請簡短說明遇到了什麼問題。
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 重現步驟
+      description: 請條列操作步驟，協助我們重現問題。
+      placeholder: |
+        1. 進入「案例覆盤」分頁
+        2. 輸入或點選某個範例
+        3. 點擊「開始覆盤」後發生異常...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 預期行為
+      description: 正常情況下應該顯示什麼結果？
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 實際行為
+      description: 實際上發生了什麼事？
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: 使用裝置與瀏覽器
+      description: 例如：iPhone 15 / Safari、Windows / Chrome、macOS / Edge
+      placeholder: iPhone / Safari 或 Desktop / Chrome
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截圖或測試輸入文字（選填）
+      description: 若有報錯截圖或導致異常的去識別化文字範例，請貼在這裡（請勿包含病患姓名、身分證字號等個資）。
